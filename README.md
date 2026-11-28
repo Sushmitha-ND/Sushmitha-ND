@@ -1,84 +1,80 @@
-<!-- PROFILE BANNER -->
+<!-- PERSONAL PROFILE DASHBOARD -->
 <p align="center">
-  <img src="./profile-banner.jpg" width="100%" alt="Curiosity Beyond Code — Technology with Purpose"/>
+  <img src="./Curiosity%20Beyond%20Code%20Dashboard.png" width="100%" alt="Curiosity Beyond Code — Technology with Purpose"/>
 </p>
 
-<h1 align="center">Hello, I'm Sushmitha N D! 👋</h1>
+<h1 align="center">👋 Hi, I'm Sushmitha N D!</h1>
 
-<h3 align="center">Computer Science Undergraduate | Exploring Technology, Finance, Business & Innovation</h3>
+<h3 align="center">Computer Science Undergraduate | Technology • Finance • Business • Innovation</h3>
 
 <p align="center">
-  Curious about how technology can create meaningful solutions across industries.
+  <i>Curiosity Beyond Code. Technology with Purpose.</i>
 </p>
 
 ---
 
-## 🌱 About Me
+## 💜 About Me
 
-I'm a Computer Science undergraduate interested in exploring the intersection of technology, finance, business and innovation.
+I'm a Computer Science undergraduate at SJBIT, Bengaluru, exploring the intersection of technology, finance, business and innovation.
 
-I enjoy learning how digital technologies can transform industries, improve decision-making and create practical solutions.
+I enjoy connecting ideas across disciplines and understanding how technology can create meaningful real-world solutions.
 
-- 🎓 Pursuing B.E. in Computer Science and Engineering.
-- 💻 Exploring Python programming and software development.
-- 📊 Interested in data analytics and AI applications.
-- 💳 Exploring FinTech and the intersection of finance and technology.
-- 🌍 Curious about international business, research, literature and culture.
-- 🚀 Building projects to strengthen my practical knowledge.
+- 🎓 B.E. in Computer Science and Engineering
+- 💻 Learning Python programming and software development
+- 📊 Exploring data analytics and visualization
+- 💳 Interested in FinTech and AI applications in Finance
+- 🌍 Curious about international business, research, literature and culture
 
-## 🔭 Areas of Interest
+## 🌱 Currently Learning
+
+| Area | Focus |
+|---|---|
+| Python | Programming fundamentals and practical applications |
+| SQL | Database fundamentals and queries |
+| Streamlit | Interactive Python applications |
+| Git & GitHub | Version control and project management |
+| Data Analytics | Data exploration and visualization |
+
+## ⭐ Areas of Interest
 
 - Financial Technology (FinTech)
 - Artificial Intelligence in Finance
 - Data Analytics and Business Intelligence
-- Technology and Business Innovation
 - International Business
-- Research and Interdisciplinary Learning
-
-## 📚 Currently Learning
-
-| Area | Current Focus |
-|---|---|
-| Python | Programming fundamentals and practical applications |
-| SQL | Database fundamentals and queries |
-| Streamlit | Building interactive Python applications |
-| Data Analytics | Exploring data and visual insights |
-| Git & GitHub | Version control and project management |
+- Technology and Business Innovation
+- Interdisciplinary Research
 
 ## 🛠️ Technologies & Tools
-
-**Currently exploring**
 
 <p>
   <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-Basics-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-Exploring-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-Learning-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-Editor-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
 ## 🚀 Projects
 
-I'm currently building practical projects as part of my Python Programming Internship.
+I'm developing practical projects as part of my Python Programming Internship.
 
-- **Personal Habit & Daily Streak Tracker** — A Python application for habit management, streak calculations and progress visualization.
-- **Currency Converter** — A project exploring currency conversion and exchange-rate information.
-- **Library Management System** — A project focused on book cataloguing and circulation management.
+| Project | Description | Progress |
+|---|---|---|
+| Personal Habit Tracker | Habit management, streak calculations and progress dashboard | In progress |
+| Currency Converter | Currency conversion and exchange-rate dashboard | Planned |
+| Library Management | Book catalogue and circulation management | Planned |
 
-More projects and detailed documentation will be added as I develop them.
+Project repositories and demonstrations will be linked here as they become ready.
 
-## 🌻 Beyond Technology
+## 🌷 Beyond Technology
 
 I believe curiosity extends beyond code.
 
-My interests include literature, psychology, culture, international affairs, education, entrepreneurship and understanding how people and societies evolve.
+My interests include literature, psychology, culture, international affairs, education, entrepreneurship and understanding people and societies.
 
-I enjoy connecting ideas across different disciplines and discovering new perspectives.
+I enjoy exploring different perspectives and connecting ideas across disciplines.
 
 ## 🤝 Let's Connect
-
-I'm interested in learning, sharing ideas and connecting with people working across technology, finance, analytics and business.
-
-<!-- Add your actual LinkedIn URL when ready -->
 
 <p>
   <a href="https://www.linkedin.com/">
@@ -89,5 +85,9 @@ I'm interested in learning, sharing ideas and connecting with people working acr
 ---
 
 <p align="center">
-  <i>Curiosity Beyond Code. Technology with Purpose.</i>
+  <i>Dream · Learn · Innovate</i>
+</p>
+
+<p align="center">
+  ✨ Building, learning and growing — one project at a time. ✨
 </p>
